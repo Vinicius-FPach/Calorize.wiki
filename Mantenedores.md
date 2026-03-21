@@ -2,7 +2,7 @@
 
 ## Vinicius Ferreira Pacheco
 
-Mantenedor e criador do projeto Calorize
+Mantenedor e criador do projeto Calorize.
 
 Aluno de Sistemas para Internet na UTFPR Guarapuava.
 
