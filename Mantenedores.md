@@ -1,5 +1,3 @@
-# Membros do projeto 
-
 ## Vinicius Ferreira Pacheco
 
 Mantenedor e criador do projeto Calorize.
