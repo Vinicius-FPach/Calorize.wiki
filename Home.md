@@ -1,6 +1,6 @@
 ### Bem-vindo!
 
-Calorize é um projeto desenvolvido para auxiliar criação e alteração de dietas, visando torna-las mais flexíveis!
+Calorize é um projeto desenvolvido para auxiliar criação e alteração de dietas, visando torná-las mais flexíveis!
 
 Saiba mais:
 
