@@ -7,4 +7,5 @@ Saiba mais:
 **1.** [Descrição do Projeto](https://github.com/Vinicius-FPach/Calorize/wiki/1.-Descrição-do-Projeto)  
 **2.** [Diagrama das atividades](https://github.com/Vinicius-FPach/Calorize/wiki/2.-Diagrama-de-Atividades)  
 **3.** [Modelagem do Banco de Dados](https://github.com/Vinicius-FPach/Calorize/wiki/3.-Modelagem-do-Banco-de-Dados)  
-**4.** [Mantenedores](https://github.com/Vinicius-FPach/Calorize/wiki/Mantenedores)
+**4.** [Autenticação e Área restrita](https://github.com/Vinicius-FPach/Calorize/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-restrita)   
+**5.** [Mantenedores](https://github.com/Vinicius-FPach/Calorize/wiki/Mantenedores)
