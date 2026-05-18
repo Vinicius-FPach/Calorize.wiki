@@ -8,5 +8,5 @@ Saiba mais:
 **2.** [Diagrama das atividades](https://github.com/Vinicius-FPach/Calorize/wiki/2.-Diagrama-de-Atividades)  
 **3.** [Modelagem do Banco de Dados](https://github.com/Vinicius-FPach/Calorize/wiki/3.-Modelagem-do-Banco-de-Dados)  
 **4.** [Autenticação e Área restrita](https://github.com/Vinicius-FPach/Calorize/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-restrita)  
-**5.** [CRUD](https://github.com/Vinicius-FPach/Calorize/wiki/4.-CRUD-Calorize) 
+**5.** [CRUD](https://github.com/Vinicius-FPach/Calorize/wiki/4.-CRUD-Calorize)  
 **6.** [Mantenedores](https://github.com/Vinicius-FPach/Calorize/wiki/Mantenedores)
