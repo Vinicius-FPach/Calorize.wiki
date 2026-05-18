@@ -6,7 +6,7 @@
 
 | Link | Descrição |
 |----|-----------|
-| [PR](https://github.com/Vinicius-FPach/Calorize/pull/4) | Migrar estilização de Bootstrap para Tailwind CSS |
+| [PR](https://github.com/Vinicius-FPach/Calorize/pull/15) | Implementado CRUD e Perfil Biométrico |
 
 ---
 
@@ -44,7 +44,7 @@ Serão criados 1 usuário administrador e 10 usuários comuns.
 ```
 ## Testes
 
-PHPUnit — Testes unitários e de integração da aplicação
+**PHPUnit** — Testes unitários e de integração da aplicação
 ```bash
 ./run test
 ```
@@ -54,12 +54,12 @@ PHPUnit — Testes unitários e de integração da aplicação
 ./run test:browser
 ```
 
-PHPCS — Verifica se o código segue os padrões de estilo definidos no projeto
+**PHPCS** — Verifica se o código segue os padrões de estilo definidos no projeto
 ```bash
 ./run phpcs
 ```
 
-PHPStan — Análise estática do código para detecção de erros e inconsistências de tipos
+**PHPStan** — Análise estática do código para detecção de erros e inconsistências de tipos
 ```bash
 ./run phpstan
 ```
