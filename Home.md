@@ -11,4 +11,5 @@ Saiba mais:
 **5.** [CRUD](https://github.com/Vinicius-FPach/Calorize/wiki/5.-CRUD-Calorize)  
 **6.** [Galeria de Imagens (Relação 1xN)](https://github.com/Vinicius-FPach/Calorize/wiki/6.-Galeria-de-Imagens-(Rela%C3%A7%C3%A3o-1xN))  
 **7.** [Relação NxN](https://github.com/Vinicius-FPach/Calorize/wiki/7.-Rela%C3%A7%C3%A3o-NxN)   
-**8.** [Mantenedores](https://github.com/Vinicius-FPach/Calorize/wiki/Mantenedores)
+**8.** [AJAX]()   
+**9.** [Mantenedores](https://github.com/Vinicius-FPach/Calorize/wiki/Mantenedores)
